@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kernel Zero - Stay undetected</title>
+<link rel="icon" href="data:image/png;base64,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">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--fg:#fff;--blue:#40eafc;--card:#0d0f12;--line:#232830;--muted:#9aa4b2;color-scheme:dark}
+:root[data-theme=light]{--bg:#fff;--fg:#000;--card:#fff;--line:#e3e7ec;--muted:#55606d;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(700px 320px at 50% 0,rgba(64,234,252,.13),transparent),var(--bg);color:var(--fg);font:16px/1.5 Manrope,system-ui,sans-serif}
+header,main{max-width:920px;margin:auto;padding:20px}
+header{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+h1{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:800;margin:0}
+h1 img{border-radius:10px}
+h2{font-size:22px;margin:0 0 16px;letter-spacing:-.02em}
+.win{background:var(--card);border:1px solid var(--line);border-top:2px solid var(--blue);border-radius:16px;padding:28px;margin:24px 0}
+#auth{max-width:420px;margin:48px auto}
+#auth form{flex-direction:column}
+#auth input{flex:none}
+form{display:flex;flex-wrap:wrap;gap:12px}
+input,button{font:inherit;color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:10px 16px;background:transparent;min-width:0}
+input{flex:1 1 180px;max-width:100%}
+input:focus{border-color:var(--blue)}
+button{cursor:pointer;font-weight:600}
+button:hover{border-color:var(--blue)}
+form button:not([type=button]),#download{background:var(--blue);border-color:var(--blue);color:#000}
+button:hover{filter:brightness(1.1)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:12px 10px;text-align:left;white-space:nowrap}
+th{color:var(--muted);font-weight:600}
+td button{padding:5px 12px}
+#msg{text-align:center;color:var(--muted)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header>
+  <h1><img src="data:image/png;base64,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" alt="" width="48" height="48"> Kernel Zero</h1>
+  <div>
+    <button id="theme">Modo claro</button>
+    <button id="logout" hidden>Cerrar sesión</button>
+  </div>
+</header>
+<main>
+  <p id="msg" role="status"></p>
+
+  <section class="win" id="auth">
+    <h2>Acceso</h2>
+    <div class="body">
+      <form id="login">
+        <input id="email" type="email" placeholder="Correo" autocomplete="email" required>
+        <input id="pass" type="password" placeholder="Contraseña" minlength="8" required>
+        <button>Entrar</button>
+        <button type="button" id="signup">Crear cuenta</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="win" id="user" hidden>
+    <h2>Panel de usuario</h2>
+    <div class="body">
+      <p id="license"></p>
+      <button id="download" hidden>Descargar ejecutable</button>
+    </div>
+  </section>
+
+  <section class="win" id="admin" hidden>
+    <h2>Panel de administrador</h2>
+    <div class="body">
+      <form id="add">
+        <input id="bEmail" type="email" placeholder="Correo del comprador" required>
+        <input id="bProduct" value="Kernel Zero" aria-label="Producto" required>
+        <input id="bAmount" type="number" step="0.01" min="0" placeholder="Importe (€)" required>
+        <button>Registrar compra</button>
+      </form>
+      <p><input id="search" placeholder="Buscar por correo"></p>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Comprador</th><th>Producto</th><th>Importe</th><th>Fecha</th><th>Estado</th><th>Acciones</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <p>Subir nueva versión del ejecutable:</p>
+      <input id="exe" type="file" accept=".exe">
+    </div>
+  </section>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script>
+// ====== CONFIGURA ESTO ======
+const SUPABASE_URL = "https://xyyrqoznpszhdnhnhvwk.supabase.co";
+const SUPABASE_KEY = "sb_publishable_IcMLGKh3MPhpcvgwK6DmEw_SbF6FCcH";   // nunca la service_role
+const FILE = "KernelZero.exe";
+// ============================
+
+const $ = id => document.getElementById(id);
+const say = t => $("msg").textContent = t;
+
+function setTheme(t){
+  document.documentElement.dataset.theme = t;
+  $("theme").textContent = t === "dark" ? "Modo claro" : "Modo oscuro";
+  try { localStorage.setItem("theme", t) } catch {}
+}
+let saved; try { saved = localStorage.getItem("theme") } catch {}
+setTheme(saved || "dark");
+$("theme").onclick = () => setTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark");
+
+const configured = !SUPABASE_URL.includes("TU-PROYECTO");
+const db = configured && window.supabase ? supabase.createClient(SUPABASE_URL, SUPABASE_KEY) : null;
+let purchases = [], isAdmin = false;
+
+async function refresh(){
+  const { data:{ session } } = await db.auth.getSession();
+  $("auth").hidden = !!session;
+  $("logout").hidden = !session;
+  $("user").hidden = !session;
+  $("admin").hidden = true;
+  if (!session) return;
+
+  const admin = await db.rpc("is_admin");
+  isAdmin = admin.data === true;
+  const { data, error } = await db.from("purchases").select("*").order("created_at", { ascending:false });
+  if (error) return say("No se pudieron cargar las compras: " + error.message);
+  purchases = data;
+
+  const mine = data.some(p => p.email === session.user.email.toLowerCase() && p.status === "activa");
+  $("license").textContent = mine
+    ? `${session.user.email}: tu licencia está activa.`
+    : `${session.user.email}: no tienes ninguna licencia activa. Contacta con el administrador.`;
+  $("download").hidden = !mine;
+  $("admin").hidden = !isAdmin;
+  if (isAdmin) draw();
+}
+
+function draw(){
+  const q = $("search").value.toLowerCase();
+  $("rows").replaceChildren(...purchases.filter(p => p.email.includes(q)).map(p => {
+    const tr = document.createElement("tr");
+    [p.email, p.product, Number(p.amount).toFixed(2) + " €",
+     new Date(p.created_at).toLocaleDateString("es-ES"), p.status]
+      .forEach(v => tr.insertCell().textContent = v);
+    const cell = tr.insertCell();
+    const btn = (label, fn) => {
+      const b = document.createElement("button");
+      b.textContent = label;
+      b.onclick = async () => {
+        const { error } = await fn();
+        say(error ? error.message : "Cambio guardado.");
+        refresh();
+      };
+      cell.append(b, " ");
+    };
+    const next = p.status === "activa" ? "revocada" : "activa";
+    btn(next === "activa" ? "Activar" : "Revocar",
+        () => db.from("purchases").update({ status:next }).eq("id", p.id));
+    const del = document.createElement("button");
+    del.textContent = "Borrar";
+    del.onclick = async () => {
+      if (del.textContent === "Borrar") { del.textContent = "Confirmar borrado"; return; }
+      const { error } = await db.from("purchases").delete().eq("id", p.id);
+      say(error ? error.message : "Compra borrada.");
+      refresh();
+    };
+    cell.append(del);
+    return tr;
+  }));
+}
+
+if (!db) {
+  say(configured ? "No se pudo cargar Supabase. Revisa tu conexión." : "Falta configurar Supabase al final de index.html.");
+  $("login").onsubmit = e => e.preventDefault();
+} else {
+  const creds = () => ({ email:$("email").value.trim().toLowerCase(), password:$("pass").value });
+  $("login").onsubmit = async e => {
+    e.preventDefault();
+    const { error } = await db.auth.signInWithPassword(creds());
+    say(error ? "No se pudo entrar: " + error.message : "");
+    refresh();
+  };
+  $("signup").onclick = async () => {
+    if (!$("login").reportValidity()) return;
+    const { error } = await db.auth.signUp({ ...creds(), options:{ emailRedirectTo:location.href.split("#")[0] } });
+    say(error ? error.message : "Revisa tu correo para confirmar la cuenta.");
+  };
+  $("logout").onclick = async () => { await db.auth.signOut(); purchases = []; $("rows").replaceChildren(); say(""); refresh(); };
+  $("add").onsubmit = async e => {
+    e.preventDefault();
+    const { error } = await db.from("purchases").insert({
+      email:$("bEmail").value.trim().toLowerCase(), product:$("bProduct").value, amount:$("bAmount").value });
+    say(error ? error.message : "Compra registrada.");
+    if (!error) { $("bEmail").value = $("bAmount").value = ""; refresh(); }
+  };
+  $("search").oninput = draw;
+  $("download").onclick = async () => {
+    const { data, error } = await db.storage.from("app").createSignedUrl(FILE, 60, { download:true });
+    if (error) return say("No se pudo descargar: " + error.message);
+    location.href = data.signedUrl;
+  };
+  $("exe").onchange = async () => {
+    const f = $("exe").files[0]; if (!f) return;
+    say("Subiendo...");
+    const { error } = await db.storage.from("app").upload(FILE, f, { upsert:true });
+    say(error ? error.message : "Ejecutable actualizado.");
+  };
+  refresh();
+}
+</script>
+</body>
+</html>
